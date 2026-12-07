@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title">
+  <title id="title">Demonstração do ARA 313 no terminal</title>
+  <rect width="1200" height="650" rx="24" fill="#0b1020"/>
+  <path d="M24 0h1152a24 24 0 0 1 24 24v48H0V24A24 24 0 0 1 24 0" fill="#1a2140"/>
+  <circle cx="35" cy="36" r="8" fill="#ff6b78"/><circle cx="64" cy="36" r="8" fill="#ffca5c"/><circle cx="93" cy="36" r="8" fill="#4bd6a5"/>
+  <text x="600" y="43" text-anchor="middle" fill="#aeb9dd" font-family="Arial,sans-serif" font-size="17">ara313 · terminal</text>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="20">
+    <text x="48" y="120" fill="#51dfbb">$</text><text x="74" y="120" fill="#f0f3ff">go run . solve --expr "x^3 - x - 2" --method bisection --a 1 --b 2</text>
+    <text x="48" y="175" fill="#b7a2ff">╭──────────────────────────────────────────────╮</text>
+    <text x="48" y="207" fill="#b7a2ff">│</text><text x="80" y="207" fill="#f0f3ff">ARA 313 · RELATÓRIO DE ANÁLISE NUMÉRICA</text><text x="595" y="207" fill="#b7a2ff">│</text>
+    <text x="48" y="239" fill="#b7a2ff">╰──────────────────────────────────────────────╯</text>
+    <text x="64" y="288" fill="#aeb9dd">Função     </text><text x="194" y="288" fill="#f0f3ff">f(x) = x^3 - x - 2</text>
+    <text x="64" y="320" fill="#aeb9dd">Método     </text><text x="194" y="320" fill="#4bd6a5">bisection · convergiu</text>
+    <text x="64" y="352" fill="#aeb9dd">Raiz       </text><text x="194" y="352" fill="#f0f3ff">1.5213797068</text>
+    <text x="64" y="384" fill="#aeb9dd">Resíduo    </text><text x="194" y="384" fill="#f0f3ff">2.3e-11</text>
+    <text x="64" y="416" fill="#aeb9dd">Iterações  </text><text x="194" y="416" fill="#f0f3ff">34</text>
+    <text x="64" y="465" fill="#b7a2ff">HISTÓRICO</text>
+    <text x="64" y="500" fill="#657193">passo │       x        │     f(x)       │ erro estimado</text>
+    <text x="64" y="534" fill="#dce4ff">  27  │ 1.5213797e+00 │ -2.45e-08     │ 7.45e-09</text>
+    <text x="64" y="566" fill="#dce4ff">  30  │ 1.5213797e+00 │  1.18e-09     │ 9.31e-10</text>
+    <text x="64" y="598" fill="#dce4ff">  34  │ 1.5213797e+00 │  2.31e-11     │ 5.82e-11</text>
+  </g>
+</svg>
